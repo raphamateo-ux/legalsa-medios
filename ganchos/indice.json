@@ -1,0 +1,158 @@
+{
+ "banco": "Ganchos en video de Grupo Legalsa (Google Flow, Omni 1.2 Flash)",
+ "actualizado": "2026-12-04",
+ "formato": "MP4 vertical 9:16, 720x1280, 24 fps, 8 segundos, sin audio, sin texto ni logos",
+ "uso": "render_reel.py: GANCHO=<ruta del clip> GANCHO_INICIO=<inicio> GANCHO_DUR=4. Se elige un clip del tema de la pieza. Si no hay clip de ese tema o algo falla, la pieza sale sin gancho.",
+ "url_base": "https://raw.githubusercontent.com/raphamateo-ux/legalsa-medios/main/ganchos/",
+ "ganchos": [
+  {
+   "tema": "socios",
+   "tema_nombre": "Conflicto entre socios",
+   "temas_filtro": [
+    "conflictos entre socios y accionistas"
+   ],
+   "archivo": "socios-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Dos socios de pie frente a frente; uno empuja una carpeta sobre la mesa de juntas"
+  },
+  {
+   "tema": "socios",
+   "tema_nombre": "Conflicto entre socios",
+   "temas_filtro": [
+    "conflictos entre socios y accionistas"
+   ],
+   "archivo": "socios-02.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Dos socios sentados de espaldas; uno se levanta y se va, queda la silla vacía"
+  },
+  {
+   "tema": "asamblea",
+   "tema_nombre": "Asamblea o aumento de capital",
+   "temas_filtro": [
+    "nulidad de asambleas, aumentos de capital y actos societarios"
+   ],
+   "archivo": "asamblea-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 3,
+   "duracion": 8,
+   "escena": "Asamblea de socios en sala de juntas; varios levantan la mano para votar"
+  },
+  {
+   "tema": "asamblea",
+   "tema_nombre": "Asamblea o aumento de capital",
+   "temas_filtro": [
+    "nulidad de asambleas, aumentos de capital y actos societarios"
+   ],
+   "archivo": "asamblea-02.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Dos pilas de hojas en blanco; una mano agranda la pila mayor, la menor queda igual"
+  },
+  {
+   "tema": "contrato",
+   "tema_nombre": "Contrato comercial incumplido",
+   "temas_filtro": [
+    "incumplimiento de contratos comerciales grandes",
+    "daños y perjuicios de alta cuantía"
+   ],
+   "archivo": "contrato-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 3,
+   "duracion": 8,
+   "escena": "Una mano deja la pluma sin firmar, cierra la carpeta y la aparta"
+  },
+  {
+   "tema": "contrato",
+   "tema_nombre": "Contrato comercial incumplido",
+   "temas_filtro": [
+    "incumplimiento de contratos comerciales grandes",
+    "daños y perjuicios de alta cuantía"
+   ],
+   "archivo": "contrato-02.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Empresario de espaldas en una bodega con los estantes vacíos"
+  },
+  {
+   "tema": "cobro",
+   "tema_nombre": "Cobro entre empresas o banco",
+   "temas_filtro": [
+    "cobro de deudas importantes entre empresas"
+   ],
+   "archivo": "cobro-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Una mano desliza un sobre en blanco hacia otras manos entrelazadas que no lo toman"
+  },
+  {
+   "tema": "demanda",
+   "tema_nombre": "Demanda contra la empresa",
+   "temas_filtro": [
+    "defensa de empresas demandadas",
+    "demandas laborales de alta cuantía o colectivas contra empresas"
+   ],
+   "archivo": "demanda-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 1,
+   "duracion": 8,
+   "escena": "Una mano deja un legajo en el mostrador de recepción; un ejecutivo se vuelve al fondo"
+  },
+  {
+   "tema": "demanda",
+   "tema_nombre": "Demanda contra la empresa",
+   "temas_filtro": [
+    "defensa de empresas demandadas",
+    "demandas laborales de alta cuantía o colectivas contra empresas"
+   ],
+   "archivo": "demanda-02.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Dueño de empresa de espaldas a la ventana; en primer plano, un legajo sobre el escritorio"
+  },
+  {
+   "tema": "herencia",
+   "tema_nombre": "Herencia con inmuebles o empresa",
+   "temas_filtro": [
+    "herencias con inmuebles o empresas",
+    "partición y cesación de comunidad de bienes"
+   ],
+   "archivo": "herencia-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Sillón vacío, llaves antiguas y una carpeta en un estudio; tres personas apartadas al fondo"
+  },
+  {
+   "tema": "inmueble",
+   "tema_nombre": "Disputa por un inmueble",
+   "temas_filtro": [
+    "disputas inmobiliarias de valor (prescripción adquisitiva, deslinde, nulidad de escrituras)"
+   ],
+   "archivo": "inmueble-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Dos hombres a cada lado de un muro de lindero en un terreno; uno señala con un plano"
+  },
+  {
+   "tema": "recurso",
+   "tema_nombre": "Recurso en un juicio grande",
+   "temas_filtro": [
+    "recursos de casación y apelación en juicios grandes"
+   ],
+   "archivo": "recurso-01.mp4",
+   "fecha": "2026-12-03",
+   "inicio": 0,
+   "duracion": 8,
+   "escena": "Abogado de espaldas sube la escalinata de un edificio de tribunales con un expediente"
+  }
+ ]
+}
